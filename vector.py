@@ -28,5 +28,8 @@ vector_store = Chroma(
     embedding_function=embeddings
 )
 
+if add_documents:
+    vector_store.add_documents(documents, ids=ids)
+
 
         
